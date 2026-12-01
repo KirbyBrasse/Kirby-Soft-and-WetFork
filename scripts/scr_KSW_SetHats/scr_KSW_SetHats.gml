@@ -39,7 +39,7 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "MiniMe",playerID,"Mini Me",spr_KSW_Player_Kirby_Hat_MiniMe_Ready_Shadow,scr_KSW_Player_Kirby_Hat_MiniMe_SpriteSet(),candy,150,0,14);
 	scr_KSW_AddHat(playerID + "_" + "Meta",playerID,"Meta",spr_KSW_Player_Kirby_Hat_Meta_Shop,scr_KSW_Player_Kirby_Hat_Meta_SpriteSet(),mage,150,0,0);
 	scr_KSW_AddHat(playerID + "_" + "Dealmaker",playerID,"Dealmaker",spr_KSW_Player_Kirby_Hat_Dealmaker_Ready,scr_KSW_Player_Kirby_Hat_Dealmaker_SpriteSet(),glimmer,150,0,5);
-	scr_KSW_AddHat(playerID + "_" + "Yarn",playerID,"Yarn",spr_KSW_Player_Kirby_Hat_Yarn_Ready_Shadow,scr_KSW_Player_Kirby_Hat_Yarn_SpriteSet(),glimmer,150,0,1);
+	scr_KSW_AddHat(playerID + "_" + "Yarn",playerID,"Yarn",spr_KSW_Player_Kirby_Hat_Yarn_Ready_Shadow,scr_KSW_Player_Kirby_Hat_Yarn_SpriteSet(),glimmer,150,0,1,,true);
 	#endregion
 	
 	#region Gooey
@@ -48,6 +48,14 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,mage,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "Diver",playerID,"Diver",spr_KSW_Player_Gooey_Hat_Diver_Ready,scr_KSW_Player_Gooey_Hat_Diver_SpriteSet(),glimmer,150,-3,6);
 	scr_KSW_AddHat(playerID + "_" + "Mini",playerID,"Mini",spr_KSW_Player_Gooey_Hat_Mini_Ready_Shadow,scr_KSW_Player_Gooey_Hat_Mini_SpriteSet(),mage,150,-2,11);
+	scr_KSW_AddHat(playerID + "_" + "MonsterHunter",playerID,"Monster Hunter",spr_KSW_Player_Gooey_Hat_MonsterHunter_Ready_Shop,scr_KSW_Player_Gooey_Hat_MonsterHunter_SpriteSet(),mage,150,-2,3);
+	scr_KSW_AddHat(playerID + "_" + "ManyEyed",playerID,"Many Eyed",spr_KSW_Player_Gooey_Hat_ManyEyed_Ready_Shadow,scr_KSW_Player_Gooey_Hat_ManyEyed_SpriteSet(),legion,150,-1,3);
+	scr_KSW_AddHat(playerID + "_" + "Miku",playerID,"Miku",spr_KSW_Player_Gooey_Hat_Miku_Shop,scr_KSW_Player_Gooey_Hat_Miku_SpriteSet(),mage,150,-1,1);
+	scr_KSW_AddHat(playerID + "_" + "Ocarina",playerID,"Ocarina",spr_KSW_Player_Gooey_Hat_Ocarina_Shop,scr_KSW_Player_Gooey_Hat_Ocarina_SpriteSet(),legion,150,-2,1);
+	scr_KSW_AddHat(playerID + "_" + "Phosphor",playerID,"Phosphor",spr_KSW_Player_Gooey_Hat_Phosphor_Shop,scr_KSW_Player_Gooey_Hat_Phosphor_SpriteSet(),legion,150,-1,9);
+	scr_KSW_AddHat(playerID + "_" + "Pikmin",playerID,"Pikmin",spr_KSW_Player_Gooey_Hat_Pikmin_Shop,scr_KSW_Player_Gooey_Hat_Pikmin_SpriteSet(),mint,150,3,12);
+	scr_KSW_AddHat(playerID + "_" + "Puddle",playerID,"Puddle",spr_KSW_Player_Gooey_Hat_Puddle_Ready,scr_KSW_Player_Gooey_Hat_Puddle_SpriteSet(),borange,150,-7,8);
+	scr_KSW_AddHat(playerID + "_" + "Rock",playerID,"Rock",spr_KSW_Player_Gooey_Hat_Rock_Ready,scr_KSW_Player_Gooey_Hat_Rock_SpriteSet(),legion,150,-2,2);
 	#endregion
 	
 	#region Elfilin
@@ -58,13 +66,14 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Ranger",playerID,"Ranger",spr_KSW_Player_Elfilin_Hat_Ranger_Ready,scr_KSW_Player_Elfilin_Hat_Ranger_SpriteSet(),candy,150,0,9);
 	scr_KSW_AddHat(playerID + "_" + "Halo",playerID,"Halo",spr_KSW_Player_Elfilin_Hat_Halo_Ready,scr_KSW_Player_Elfilin_Hat_Halo_SpriteSet(),glimmer,150,1,18);
 	scr_KSW_AddHat(playerID + "_" + "Earring",playerID,"Earring",spr_KSW_Player_Elfilin_Hat_Earring_Ready,scr_KSW_Player_Elfilin_Hat_Earring_SpriteSet(),glimmer,150,9,6);
-	scr_KSW_AddHat(playerID + "_" + "Canon",playerID,"Canon",spr_KSW_Player_Elfilin_Hat_Canon_Ready_Shadow,scr_KSW_Player_Elfilin_Hat_Canon_SpriteSet(),mage,150,2,3);
+	scr_KSW_AddHat(playerID + "_" + "Canon",playerID,"Canon",spr_KSW_Player_Elfilin_Hat_Canon_Ready_Shadow,scr_KSW_Player_Elfilin_Hat_Canon_SpriteSet(),mage,150,2,3,,true);
 	#endregion
 	
 	#region Marx
 	var playerID = "marx";
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,flux,0,0,0,true);
+	scr_KSW_AddHat(playerID + "_" + "AngelAndDevil",playerID,"Angel and Devil",spr_KSW_Player_Marx_Hat_AngelAndDevil_Ready,scr_KSW_Player_Marx_Hat_AngelAndDevil_SpriteSet(),legion,150,3,23);
 	#endregion
 	
 	#region Waddle Dee
@@ -75,14 +84,14 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Sailor",playerID,"Sailor",spr_KSW_Player_WaddleDee_Hat_Sailor_Ready,scr_KSW_Player_WaddleDee_Hat_Sailor_SpriteSet(),mage,150,2,5);
 	scr_KSW_AddHat(playerID + "_" + "Raldee",playerID,"Raldee",spr_KSW_Player_WaddleDee_Hat_Raldee_Ready,scr_KSW_Player_WaddleDee_Hat_Raldee_SpriteSet(),mint,150,3,8);
 	scr_KSW_AddHat(playerID + "_" + "Doo",playerID,"Doo",spr_KSW_Player_WaddleDee_Hat_Doo_Ready,scr_KSW_Player_WaddleDee_Hat_Doo_SpriteSet(),borange,150,1,3);
-	scr_KSW_AddHat(playerID + "_" + "Yarn",playerID,"Yarn",spr_KSW_Player_WaddleDee_Hat_Yarn_Ready_Shadow,scr_KSW_Player_WaddleDee_Hat_Yarn_SpriteSet(),borange,150,1,1);
+	scr_KSW_AddHat(playerID + "_" + "Yarn",playerID,"Yarn",spr_KSW_Player_WaddleDee_Hat_Yarn_Ready_Shadow,scr_KSW_Player_WaddleDee_Hat_Yarn_SpriteSet(),borange,150,1,1,,true);
 	#endregion
 	
 	#region Susie
 	var playerID = "susie";
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,candy,0,0,0,true);
-	scr_KSW_AddHat(playerID + "_" + "Weekend",playerID,"Weekend",spr_KSW_Player_Susie_Hat_Weekend_Ready,scr_KSW_Player_Susie_Hat_Weekend_SpriteSet(),candy,150,3,16);
+	scr_KSW_AddHat(playerID + "_" + "Weekend",playerID,"Weekend",spr_KSW_Player_Susie_Hat_Weekend_Ready,scr_KSW_Player_Susie_Hat_Weekend_SpriteSet(),candy,150,-1,16);
 	scr_KSW_AddHat(playerID + "_" + "Doctor",playerID,"Doctor",spr_KSW_Player_Susie_Hat_Doctor_Ready,scr_KSW_Player_Susie_Hat_Doctor_SpriteSet(),mage,150,-1,14);
 	scr_KSW_AddHat(playerID + "_" + "DisasterOfPassion",playerID,"Disaster of Passion",spr_KSW_Player_Susie_Hat_DisasterOfPassion_Ready,scr_KSW_Player_Susie_Hat_DisasterOfPassion_SpriteSet(),borange,150,-1,20);
 	scr_KSW_AddHat(playerID + "_" + "Samus",playerID,"Samus",spr_KSW_Player_Susie_Hat_Samus_Ready,scr_KSW_Player_Susie_Hat_Samus_SpriteSet(),candy,150,1,13);
@@ -134,6 +143,7 @@ function scr_KSW_SetHats()
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,borange,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "Hurt",playerID,"Hurt",spr_KSW_Player_Kabula_Hat_Hurt_Ready_Shadow,scr_KSW_Player_Kabula_Hat_Hurt_SpriteSet(),borange,150,6,65);
+	scr_KSW_AddHat(playerID + "_" + "AirRider",playerID,"Air Rider",spr_KSW_Player_Kabula_Hat_AirRider_Ready_Shadow,scr_KSW_Player_Kabula_Hat_AirRider_SpriteSet(),borange,150,-7,44);
 	#endregion
 	
 	#region Starman

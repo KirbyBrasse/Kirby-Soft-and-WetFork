@@ -11,6 +11,7 @@
   "androidsourcedir":"",
   "author":"",
   "classname":"",
+  "ConfigValues":{},
   "copyToTargets":8,
   "description":"",
   "exportToGame":true,

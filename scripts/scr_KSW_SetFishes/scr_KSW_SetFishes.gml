@@ -193,6 +193,8 @@ function scr_KSW_SetFishes()
 	var series_IceClimbers = global.KSW_SeriesIDs[? "iceClimbers"];
 	var series_SkiFree = global.KSW_SeriesIDs[? "skiFree"];
 	var series_FiendFolio = global.KSW_SeriesIDs[? "fiendFolio"];
+	var series_HalfLife = global.KSW_SeriesIDs[? "halfLife"];
+	var series_Danganronpa = global.KSW_SeriesIDs[? "danganronpa"];
 	#endregion
 	
 	#region Stages
@@ -1395,7 +1397,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Touchy Fish",spr_KSW_Fish_TouchyFish,spr_KSW_Fish_TouchyFish_Pal,series_WiiPlay,mage,1,grassBeach,KSW_Phases.none,200);
 	scr_KSW_AddFish("Mystery Fish",spr_KSW_Fish_MysteryFish,spr_KSW_Fish_MysteryFish_Pal,series_WiiPlay,flux,2,grassBeach,KSW_Phases.none,250);
 	scr_KSW_AddFish("King of the Pond",spr_KSW_Fish_PondKing,spr_KSW_Fish_PondKing_Pal,series_WiiPlay,legion,3,grassBeach,KSW_Phases.none,350);
-	scr_KSW_AddFish("Eleking",spr_KSW_Fish_Eleking,spr_KSW_Fish_Eleking_Pal,series_Ultraman,borange,3,serranoSprings,KSW_Phases.day,90000);
+	scr_KSW_AddFish("Eleking",spr_KSW_Fish_Eleking,spr_KSW_Fish_Eleking_Pal,series_Ultraman,borange,3,serranoSprings,KSW_Phases.day,90000,-32,28);
 	scr_KSW_AddFish("Frog The Jam",spr_KSW_Fish_FrogTheJam,spr_KSW_Fish_FrogTheJam_Pal,series_Yugioh,mint,0,hallowReen,KSW_Phases.day,1000);
 	scr_KSW_AddFish("Star Boy",spr_KSW_Fish_StarBoy,spr_KSW_Fish_StarBoy_Pal,series_Yugioh,candy,0,hallowReen,KSW_Phases.day,1200);
 	scr_KSW_AddFish("Treeborn Frog",spr_KSW_Fish_TreebornFrog,spr_KSW_Fish_TreebornFrog_Pal,series_Yugioh,mint,0,cloudyPark,KSW_Phases.day,900);
@@ -1451,7 +1453,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Grapps",spr_KSW_Fish_Grapps,spr_KSW_Fish_Grapps_Pal,series_ShovelKnight,candy,1,grassBeach,KSW_Phases.day,1800);
 	scr_KSW_AddFish("Gulper Mage",spr_KSW_Fish_GulperMage,spr_KSW_Fish_GulperMage_Pal,series_ShovelKnight,flux,1,grassBeach,KSW_Phases.night,2000);
 	scr_KSW_AddFish("Mantar",spr_KSW_Fish_Mantar,spr_KSW_Fish_Mantar_Pal,series_ShovelKnight,legion,0,grassBeach,KSW_Phases.day,800);
-	scr_KSW_AddFish("Floundair",spr_KSW_Fish_Floundair,spr_KSW_Fish_Floundair_Pal,series_ShovelKnight,mint,0,grassBeach,KSW_Phases.day,900);
+	scr_KSW_AddFish("Floundair",spr_KSW_Fish_Floundair,spr_KSW_Fish_Floundair_Pal,series_ShovelKnight,mint,0,cloudyPark,KSW_Phases.day,900);
 	scr_KSW_AddFish("Axolongl",spr_KSW_Fish_Axolongl,spr_KSW_Fish_Axolongl_Pal,series_ShovelKnight,glimmer,1,serranoSprings,KSW_Phases.day,1500);
 	scr_KSW_AddFish("Mini Angler",spr_KSW_Fish_MiniAngler,spr_KSW_Fish_MiniAngler_Pal,series_ShovelKnight,flux,0,grassBeach,KSW_Phases.night,800);
 	scr_KSW_AddFish("Lunkeroth",spr_KSW_Fish_Lunkeroth,spr_KSW_Fish_Lunkeroth_Pal,series_ShovelKnight,flux,1,grassBeach,KSW_Phases.night,1700);
@@ -2783,20 +2785,20 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Shy Guy (Surfing)",spr_KSW_Fish_ShyGuySurfing,spr_KSW_Fish_ShyGuySurfing_Pal,series_ShyGuySurfing,candy,2,grassBeach,KSW_Phases.day,20240);
 	scr_KSW_AddFish("Gyro Zeppeli",spr_KSW_Fish_GyroZeppeli,spr_KSW_Fish_GyroZeppeli_Pal,series_JJBA,borange,3,serranoSprings,KSW_Phases.afternoon,200000);
 	scr_KSW_AddFish("Baoh",spr_KSW_Fish_Baoh,spr_KSW_Fish_Baoh_Pal,series_JJBA,mage,2,serranoSprings,KSW_Phases.night,19840);
-	scr_KSW_AddFish("The Bad Batter",spr_KSW_Fish_TheBadBatter,spr_KSW_Fish_TheBadBatter_Pal,series_OFF,mage,3,androidPort,KSW_Phases.night,10000,0,0,0,snd_KSW_Fish_OffFish);
+	scr_KSW_AddFish("The Bad Batter",spr_KSW_Fish_TheBadBatter,spr_KSW_Fish_TheBadBatter_Pal,series_OFF,mage,3,androidPort,KSW_Phases.night,10000);
 	scr_KSW_AddFish("The Batter",spr_KSW_Fish_TheBatter,spr_KSW_Fish_TheBatter_Pal,series_OFF,mage,1,grassBeach,KSW_Phases.none,1000,3,13);
 	scr_KSW_AddFish("The Judge",spr_KSW_Fish_TheJudge,spr_KSW_Fish_TheJudge_Pal,series_OFF,mage,1,grassBeach,KSW_Phases.day,1000);
 	scr_KSW_AddFish("Alpha, Omega, Epsilon",spr_KSW_Fish_AlphaOmegaEpsilon,spr_KSW_Fish_AlphaOmegaEpsilon_Pal,series_OFF,mage,1,creamCrevasse,KSW_Phases.none,3000,0,-30);
-	scr_KSW_AddFish("Common Specter",spr_KSW_Fish_CommonSpecter,spr_KSW_Fish_CommonSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,10,0,12,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("One Eyed Specter",spr_KSW_Fish_OneEyedSpecter,spr_KSW_Fish_OneEyedSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,10,-6,2,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("Fat Specter",Spr_KSW_Fish_FatSpecter,Spr_KSW_Fish_FatSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,100,-5,15,0,snd_KSW_Fish_OffFish);
+	scr_KSW_AddFish("Common Specter",spr_KSW_Fish_CommonSpecter,spr_KSW_Fish_CommonSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,10,0,12);
+	scr_KSW_AddFish("One Eyed Specter",spr_KSW_Fish_OneEyedSpecter,spr_KSW_Fish_OneEyedSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,10,-6,2);
+	scr_KSW_AddFish("Fat Specter",Spr_KSW_Fish_FatSpecter,Spr_KSW_Fish_FatSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,100,-5,15);
 	scr_KSW_AddFish("Dedan",Spr_KSW_Fish_Dedan,Spr_KSW_Fish_Dedan_Pal,series_OFF,mage,2,creamCrevasse,KSW_Phases.day,10000,-8,8);
 	scr_KSW_AddFish("Japhet",Spr_KSW_Fish_Japhet,Spr_KSW_Fish_Japhet_Pal,series_OFF,mage,2,hallowReen,KSW_Phases.afternoon,20000);
 	scr_KSW_AddFish("Enoch",Spr_KSW_Fish_Enoch,Spr_KSW_Fish_Enoch_Pal,series_OFF,mage,2,creamCrevasse,KSW_Phases.night,30000);
-	scr_KSW_AddFish("Delta, Ipsilon, Sigma",Spr_KSW_Fish_DeltaIpsilonSigma,Spr_KSW_Fish_DeltaIpsilonSigma_Pal,series_OFF,mage,2,androidPort,KSW_Phases.none,12008);
-	scr_KSW_AddFish("The Queen",Spr_KSW_Fish_TheQueen,Spr_KSW_Fish_TheQueen_PAL,series_OFF,mage,2,androidPort,KSW_Phases.none,12008,0,0,0,snd_KSW_Fish_TheQueen);
-	scr_KSW_AddFish("Hugo (OFF)",Spr_KSW_Fish_HugoOff,Spr_KSW_Fish_HugoOff_Pal,series_OFF,mage,3,androidPort,KSW_Phases.none,102008,0,0,0,snd_KSW_Fish_HugoOff);
-	scr_KSW_AddFish("Sugar",SPR_KSW_Fish_Sugar,SPR_KSW_Fish_Sugar_Pal,series_OFF,mage,3,grassBeach,KSW_Phases.none,102008,0,0,0,snd_KSW_Fish_Sugar);
+	scr_KSW_AddFish("Delta, Ipsilon, Sigma",Spr_KSW_Fish_DeltaIpsilonSigma,Spr_KSW_Fish_DeltaIpsilonSigma_Pal,series_OFF,mage,2,androidPort,KSW_Phases.none,1000);
+	scr_KSW_AddFish("The Queen",Spr_KSW_Fish_TheQueen,Spr_KSW_Fish_TheQueen_PAL,series_OFF,mage,2,androidPort,KSW_Phases.none,1000);
+	scr_KSW_AddFish("Hugo (OFF)",Spr_KSW_Fish_HugoOff,Spr_KSW_Fish_HugoOff_Pal,series_OFF,mage,3,androidPort,KSW_Phases.none,100000);
+	scr_KSW_AddFish("Sugar",SPR_KSW_Fish_Sugar,SPR_KSW_Fish_Sugar_Pal,series_OFF,mage,3,grassBeach,KSW_Phases.none,100000);
 	scr_KSW_AddFish("The World According To Fish",spr_KSW_Fish_TheWorldAccordingToFish,spr_KSW_Fish_TheWorldAccordingToFish_Pal,series_Misc,mage,3,anyStage,KSW_Phases.none,100000);
 	scr_KSW_AddFish("Nowak",spr_KSW_Fish_Nowak,spr_KSW_Fish_Nowak_Pal,series_BrutalOrchestra,glimmer,0,anyStage,KSW_Phases.none,2300);
 	scr_KSW_AddFish("Bosch",spr_KSW_Fish_Bosch,spr_KSW_Fish_Bosch_Pal,series_BrutalOrchestra,flux,0,anyStage,KSW_Phases.none,2300);
@@ -3022,8 +3024,8 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Gareth",spr_KSW_Fish_Gareth,spr_KSW_Fish_Gareth_Pal,series_MegaManX,mage,2,hallowReen,KSW_Phases.none,20010);
 	scr_KSW_AddFish("Skullhead",spr_KSW_Fish_Skullhead,spr_KSW_Fish_Skullhead_Pal,series_MegaManX,candy,2,serranoSprings,KSW_Phases.afternoon,20010);
 	scr_KSW_AddFish("Isaz and Sowilo",spr_KSW_Fish_IsazAndSowilo,spr_KSW_Fish_IsazAndSowilo_Pal,series_MegaManX,candy,2,serranoSprings,KSW_Phases.night,20010);
-	scr_KSW_AddFish("Yo, This Song Is Really Good",spr_KSW_Fish_YoThisSong,spr_KSW_Fish_YoThisSong_Pal,series_MegaManX,glimmer,3,androidPort,KSW_Phases.none,202000,0,0,-1,snd_KSW_Fish_YoThisSong);
-	scr_KSW_AddFish("What Am I Fighting For?????????",spr_KSW_Fish_WAIFF,spr_KSW_Fish_WAIFF_Pal,series_MegaManX,mage,3,androidPort,KSW_Phases.none,199700,0,0,-1,snd_KSW_Fish_WAIFF);
+	scr_KSW_AddFish("This Song Is Really Good",spr_KSW_Fish_YoThisSong,spr_KSW_Fish_YoThisSong_Pal,series_MegaManX,glimmer,3,androidPort,KSW_Phases.none,202000,0,0,-1,snd_KSW_Fish_YoThisSong);
+	scr_KSW_AddFish("What Am I Fighting For",spr_KSW_Fish_WAIFF,spr_KSW_Fish_WAIFF_Pal,series_MegaManX,mage,3,androidPort,KSW_Phases.none,199700,0,0,-1,snd_KSW_Fish_WAIFF);
 	scr_KSW_AddFish("Axl",spr_KSW_Fish_Axl,spr_KSW_Fish_Axl_Pal,series_MegaManX8,candy,3,androidPort,KSW_Phases.none,20030);
 	scr_KSW_AddFish("Red (X7)",spr_KSW_Fish_RedX7,spr_KSW_Fish_RedX7_Pal,series_MegaManX8,candy,3,androidPort,KSW_Phases.none,200300);
 	scr_KSW_AddFish("Metall Army",spr_KSW_Fish_MetallArmy,spr_KSW_Fish_MetallArmy_Pal,series_MegaManX8,mint,0,hallowReen,KSW_Phases.day,224);
@@ -3139,7 +3141,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Gockroach S",spr_KSW_Fish_GockroachS,spr_KSW_Fish_GockroachS_Pal,series_MegaMan,borange,0,cloudyPark,KSW_Phases.afternoon,700);
 	scr_KSW_AddFish("Heli Metall",spr_KSW_Fish_HeliMetall,spr_KSW_Fish_HeliMetall_Pal,series_MegaMan,mint,0,cloudyPark,KSW_Phases.afternoon,700);
 	scr_KSW_AddFish("Tripropellan",spr_KSW_Fish_Tripropellan,spr_KSW_Fish_Tripropellan_Pal,series_MegaMan,flux,0,cloudyPark,KSW_Phases.afternoon,700);
-	scr_KSW_AddFish("HannyaNED²",spr_KSW_Fish_HannyaNED2,spr_KSW_Fish_HannyaNED2_Pal,series_MegaMan,flux,3,cloudyPark,KSW_Phases.night,70000);
+	scr_KSW_AddFish("HannyaNED2",spr_KSW_Fish_HannyaNED2,spr_KSW_Fish_HannyaNED2_Pal,series_MegaMan,flux,3,cloudyPark,KSW_Phases.night,70000);
 	scr_KSW_AddFish("Wily Capsule",spr_KSW_Fish_WilyCapsule,spr_KSW_Fish_WilyCapsule_Pal,series_MegaMan,candy,3,cloudyPark,KSW_Phases.none,199500);
 	scr_KSW_AddFish("Baja Blast",spr_KSW_Fish_Baja_Blast,spr_KSW_Fish_Baja_Blast_Pal,series_Misc,mage,1,creamCrevasse,KSW_Phases.none,385,-25,-40); //If I've done any of these wrong, or they're not suitable for the game, or anything else, feel free to remove/change anything.
 	scr_KSW_AddFish("Shadow Mantle Holder",spr_KSW_Fish_MantleHolder,spr_KSW_Fish_MantleHolder_Pal,series_Deltarune,candy,2,hallowReen,KSW_Phases.night,150,0,0,,snd_KSW_Fish_MantleLaugh);
@@ -3163,7 +3165,6 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("The Underling",spr_KSW_Fish_The_Underling,spr_KSW_Fish_The_Underling_Pal,series_badendtheater,flux,2,serranoSprings,KSW_Phases.night,8000,-15,-16);
 	scr_KSW_AddFish("The Overlord",spr_KSW_Fish_The_Overlord,spr_KSW_Fish_The_Overlord_Pal,series_badendtheater,candy,3,hallowReen,KSW_Phases.none,8000,-19,-16);
 	scr_KSW_AddFish("Crappy Looking FIsh",spr_KSW_Fish_Crappy_Looking_Fish,spr_KSW_Fish_Crappy_Looking_Fish_Pal,series_tadc,borange,2,grassBeach,KSW_Phases.none,5350,-70,-48,,snd_KSW_Fish_ZachHadel);
-	
 	#macro KSW_RainmakerTotalFishCondition 500
 	var rainmakerCatchScript = function()
 	{
@@ -3173,7 +3174,7 @@ function scr_KSW_SetFishes()
 	{
 		return (global.KSW_CaughtTotalFishCount >= KSW_RainmakerTotalFishCondition);
 	}
-	var rainmaker = scr_KSW_AddFish("Rainmaker",spr_KSW_Fish_Crappy_Looking_Fish,spr_KSW_Fish_Crappy_Looking_Fish_Pal,series_Misc,legion,2,anyStage,KSW_Phases.none,333333,,,rainmakerCatchScript); //STRIMPTODO
+	var rainmaker = scr_KSW_AddFish("Rainmaker",spr_KSW_Fish_Rainmaker,spr_KSW_Fish_Rainmaker_Pal,series_Misc,legion,2,anyStage,KSW_Phases.none,333333,,,rainmakerCatchScript);
 	rainmaker.poolCondition = rainmakerPoolCondition;
 	scr_KSW_AddFish("Sprite Locator",spr_KSW_Fish_SpriteLocator,spr_KSW_Fish_SpriteLocator_Pal,series_Fortnite,candy,2,anyStage,KSW_Phases.none,80000);
 	scr_KSW_AddFish("TheSecondComing.exe",spr_KSW_Fish_TheSecondComingExe,spr_KSW_Fish_TheSecondComingExe_Pal,series_AnimationVERSUS,borange,3,androidPort,KSW_Phases.none,21014,-29,-14);
@@ -3200,7 +3201,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Glyde",spr_KSW_Fish_Glyde,spr_KSW_Fish_Glyde_Pal,series_Undertale,legion,2,grassBeach,KSW_Phases.afternoon,14500,-53,-34);
 	scr_KSW_AddFish("Dust Elemental",spr_KSW_Fish_Dust_Elemental,spr_KSW_Fish_Dust_Elemental_Pal,series_vampireSurvivors,borange,0,hallowReen,KSW_Phases.afternoon,2500,-18,-20);
 	scr_KSW_AddFish("Musc Musc",spr_KSW_Fish_Musc_Musc,spr_KSW_Fish_Musc_Musc_Pal,series_vampireSurvivors,mint,0,hallowReen,KSW_Phases.day,2250,-15,-14);
-	scr_KSW_AddFish("Merman (Vampire Survivors)",spr_KSW_Fish_Merman_VS,spr_KSW_Fish_Merman_VS_Pal,series_vampireSurvivors,legion,0,hallowReen,KSW_Phases.night,4500,-15,-10);
+	scr_KSW_AddFish("Merman (VS)",spr_KSW_Fish_Merman_VS,spr_KSW_Fish_Merman_VS_Pal,series_vampireSurvivors,legion,0,hallowReen,KSW_Phases.night,4500,-15,-10);
 	scr_KSW_AddFish("Psychic Ogre",spr_KSW_Fish_Psychic_Ogre,spr_KSW_Fish_Psychic_Ogre_Pal,series_vampireSurvivors,candy,1,hallowReen,KSW_Phases.night,5550,-9,-13);
 	scr_KSW_AddFish("Fallen Cherub",spr_KSW_Fish_Fallen_Cherub,spr_KSW_Fish_Fallen_Cherub_Pal,series_vampireSurvivors,glimmer,0,cloudyPark,KSW_Phases.none,800,-12,-12);
 	scr_KSW_AddFish("Fallen Cherubbello",spr_KSW_Fish_Fallen_Cherubbello,spr_KSW_Fish_Fallen_Cherubbello_Pal,series_vampireSurvivors,glimmer,1,cloudyPark,KSW_Phases.none,1350,-15,-13);
@@ -3293,7 +3294,7 @@ function scr_KSW_SetFishes()
     scr_KSW_AddFish("Ansem",spr_KSW_Fish_Ansem,spr_KSW_Fish_Ansem_Pal,series_KingdomHearts,flux,3,cloudyPark,KSW_Phases.night,100000);
 	scr_KSW_AddFish("Sinistar",spr_KSW_Fish_Sinistar,spr_KSW_Fish_Sinistar_Pal,series_Sinistar,flux,3,cloudyPark,KSW_Phases.night,198300,0,0,-1,snd_KSW_Fish_BewareILive);
 	scr_KSW_AddFish("Onkey",spr_KSW_Fish_Onkey,spr_KSW_Fish_Onkey_Pal,series_Misc,glimmer,3,anyStage,KSW_Phases.none,202600,0,0,-1,snd_KSW_Fish_FunkyOnkey);
-	scr_KSW_AddFish("Haha Jonathan, Squid Polyp",spr_KSW_Fish_SquidPolyp,spr_KSW_Fish_SquidPolyp_Pal,series_RiskRain,mint,3,androidPort,KSW_Phases.none,202500);
+	//scr_KSW_AddFish("Haha Jonathan, Squid Polyp",spr_KSW_Fish_SquidPolyp,spr_KSW_Fish_SquidPolyp_Pal,series_RiskRain,mint,3,androidPort,KSW_Phases.none,202500);
 	scr_KSW_AddFish("Zelda",spr_KSW_Fish_Zelda,spr_KSW_Fish_Zelda_Pal,series_TheLegendOfZelda,mage,3,creamCrevasse,KSW_Phases.none,90000);
 	scr_KSW_AddFish("Ganon",spr_KSW_Fish_Ganon,spr_KSW_Fish_Ganon_Pal,series_TheLegendOfZelda,flux,3,serranoSprings,KSW_Phases.night,198600);
 	scr_KSW_AddFish("Master Sword",spr_KSW_Fish_MasterSword,spr_KSW_Fish_MasterSword_Pal,series_TheLegendOfZelda,mint,3,androidPort,KSW_Phases.none,19920);
@@ -3398,7 +3399,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Imago",spr_KSW_Fish_Imago,spr_KSW_Fish_Imago_Pal,series_Metroid,flux,2,cloudyPark,KSW_Phases.afternoon,10000);
 	scr_KSW_AddFish("Nightmare",spr_KSW_Fish_Nightmare,spr_KSW_Fish_Nightmare_Pal,series_Metroid,flux,2,androidPort,KSW_Phases.night,20000);
 	scr_KSW_AddFish("Mecha Ridley",spr_KSW_Fish_MechaRidley,spr_KSW_Fish_MechaRidley_Pal,series_Metroid,flux,3,androidPort,KSW_Phases.none,20020);
-	scr_KSW_AddFish("Starship (Zero Mission)",spr_KSW_Fish_StarshipZeroMission,spr_KSW_Fish_StarshipZeroMission_Pal,series_Metroid,borange,3,cloudyPark,KSW_Phases.day,20040);
+	scr_KSW_AddFish("Starship (ZM)",spr_KSW_Fish_StarshipZeroMission,spr_KSW_Fish_StarshipZeroMission_Pal,series_Metroid,borange,3,cloudyPark,KSW_Phases.day,20040);
 	scr_KSW_AddFish("Samus's Gunship",spr_KSW_Fish_SamusGunship,spr_KSW_Fish_SamusGunship_Pal,series_Metroid,mint,3,cloudyPark,KSW_Phases.afternoon,19940);
 	scr_KSW_AddFish("Starship (Fusion)",spr_KSW_Fish_StarshipFusion,spr_KSW_Fish_StarshipFusion_Pal,series_Metroid,flux,3,cloudyPark,KSW_Phases.night,20020);
 	scr_KSW_AddFish("Sahagin",spr_KSW_Fish_Sahagin,spr_KSW_Fish_Sahagin_Pal,series_FinalFantasy,mint,0,serranoSprings,KSW_Phases.none,199);
@@ -3498,7 +3499,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Cain",spr_KSW_Fish_Cain,spr_KSW_Fish_Cain_Pal,series_TheBindingOfIsaacRebirth,borange,1,serranoSprings,KSW_Phases.afternoon,10001,-14,-12);
 	scr_KSW_AddFish("Judas",spr_KSW_Fish_Judas,spr_KSW_Fish_Judas_Pal,series_TheBindingOfIsaacRebirth,candy,1,hallowReen,KSW_Phases.night,10005,-14,-16);
 	scr_KSW_AddFish("Blue Baby",spr_KSW_Fish_Blue_Baby,spr_KSW_Fish_Blue_Baby_Pal,series_TheBindingOfIsaacRebirth,mage,2,hallowReen,KSW_Phases.night,9000,-14,-12);
-	scr_KSW_AddFish("Eve (The Binding of Isaac)",spr_KSW_Fish_Eve_TBOI,spr_KSW_Fish_Eve_TBOI_Pal,series_TheBindingOfIsaacRebirth,legion,1,hallowReen,KSW_Phases.none,10100,-15,-17);
+	scr_KSW_AddFish("Eve (Isaac)",spr_KSW_Fish_Eve_TBOI,spr_KSW_Fish_Eve_TBOI_Pal,series_TheBindingOfIsaacRebirth,legion,1,hallowReen,KSW_Phases.none,10100,-15,-17);
 	scr_KSW_AddFish("Samson",spr_KSW_Fish_Samson,spr_KSW_Fish_Samson_Pal,series_TheBindingOfIsaacRebirth,candy,1,serranoSprings,KSW_Phases.none,10050,-17,-15);
 	scr_KSW_AddFish("Azazel",spr_KSW_Fish_Azazel,spr_KSW_Fish_Azazel_Pal,series_TheBindingOfIsaacRebirth,candy,2,hallowReen,KSW_Phases.night,10666,-19,-21);
 	scr_KSW_AddFish("Lazarus",spr_KSW_Fish_Lazarus,spr_KSW_Fish_Lazarus_Pal,series_TheBindingOfIsaacRebirth,borange,1,hallowReen,KSW_Phases.none,10050,-15,-13);
@@ -3556,14 +3557,14 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Daiwa Scarlet",spr_KSW_Fish_DaiwaScarlet,spr_KSW_Fish_DaiwaScarlet_Pal,series_Umamusume,borange,2,grassBeach,KSW_Phases.afternoon,1630);
 	scr_KSW_AddFish("Dantsu Flame", spr_KSW_Fish_DantsuFlame,spr_KSW_Fish_DantsuFlame_Pal,series_Umamusume,candy,1,serranoSprings,KSW_Phases.afternoon,1630);
 	scr_KSW_AddFish("Duramente",spr_KSW_Fish_Duramente,spr_KSW_Fish_Duramente_Pal,series_Umamusume,flux,3,hallowReen,KSW_Phases.night,1660);
-	scr_KSW_AddFish("El Condor Pasa",spr_KSW_Fish_ElCondorPasa,spr_KSW_Fish_ElCondorPasa_Pal,series_Umamusume,borange,2,grassBeach,KSW_Phases.day,1630,0,0,0,snd_KSW_Fish_ElCondorPasa);
+	scr_KSW_AddFish("El Condor Pasa",spr_KSW_Fish_ElCondorPasa,spr_KSW_Fish_ElCondorPasa_Pal,series_Umamusume,borange,2,grassBeach,KSW_Phases.day,1630,0,0,,snd_KSW_Fish_ElCondorPasa);
 	scr_KSW_AddFish("Fuji Kiseki",spr_KSW_Fish_FujiKiseki,spr_KSW_Fish_FujiKiseki_Pal,series_Umamusume,legion,2,grassBeach,KSW_Phases.night,1680);
 	scr_KSW_AddFish("Gold Ship",spr_KSW_Fish_GoldShip,spr_KSW_Fish_GoldShip_Pal,series_Umamusume,candy,2,grassBeach,KSW_Phases.none,1700);
 	scr_KSW_AddFish("Grass Wonder",spr_KSW_Fish_GrassWonder,spr_KSW_Fish_GrassWonder_Pal,series_Umamusume,mage,2,grassBeach,KSW_Phases.day,1520);
 	scr_KSW_AddFish("Happy Meek",spr_KSW_Fish_HappyMeek,spr_KSW_Fish_HappyMeek_Pal,series_Umamusume,mage,0,cloudyPark,KSW_Phases.day,1630);
 	scr_KSW_AddFish("Jungle Pocket",spr_KSW_Fish_JunglePocket,spr_KSW_Fish_JunglePocket_Pal,series_Umamusume,mint,3,grassBeach,KSW_Phases.afternoon,1580);
 	scr_KSW_AddFish("King Halo",spr_KSW_Fish_KingHalo,spr_KSW_Fish_KingHalo_Pal,series_Umamusume,mage,1,grassBeach,KSW_Phases.afternoon,1590);
-	scr_KSW_AddFish("Kitasan Black",spr_KSW_Fish_KitasanBlack,spr_KSW_Fish_KitasanBlack_Pal,series_Umamusume,candy,3,grassBeach,KSW_Phases.day,1620,0,0,0,snd_KSW_Fish_KitasanBlack);
+	scr_KSW_AddFish("Kitasan Black",spr_KSW_Fish_KitasanBlack,spr_KSW_Fish_KitasanBlack_Pal,series_Umamusume,candy,3,grassBeach,KSW_Phases.day,1620,0,0,,snd_KSW_Fish_KitasanBlack);
 	scr_KSW_AddFish("Manhattan Cafe",spr_KSW_Fish_ManhattanCafe,spr_KSW_Fish_ManhattanCafe_Pal,series_Umamusume,flux,3,hallowReen,KSW_Phases.afternoon,1550);
 	scr_KSW_AddFish("Marvelous Sunday",spr_KSW_Fish_MarvelousSunday,spr_KSW_Fish_MarvelousSunday_Pal,series_Umamusume,glimmer,2,creamCrevasse,KSW_Phases.day,1450);
 	scr_KSW_AddFish("Matikanefukukitaru",spr_KSW_Fish_Matikanefukukitaru,spr_KSW_Fish_Matikanefukukitaru_Pal,series_Umamusume,borange,1,hallowReen,KSW_Phases.day,1580);
@@ -3582,27 +3583,131 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Seiun Sky",spr_KSW_Fish_SeiunSky,spr_KSW_Fish_SeiunSky_Pal,series_Umamusume,mage,1,grassBeach,KSW_Phases.day,1550);
 	scr_KSW_AddFish("Silence Suzuka",spr_KSW_Fish_SilenceSuzuka,spr_KSW_Fish_SilenceSuzuka_pal,series_Umamusume,borange,3,grassBeach,KSW_Phases.afternoon,1610);
 	scr_KSW_AddFish("Sounds Of Earth",spr_KSW_Fish_SoundsOfEarth,spr_KSW_Fish_SoundsOfEarth_Pal,series_Umamusume,legion,2,cloudyPark,KSW_Phases.day,1610);
-	scr_KSW_AddFish("Special Week",spr_KSW_Fish_SpecialWeek,spr_KSW_Fish_SpecialWeek_Pal,series_Umamusume,glimmer,3,creamCrevasse,KSW_Phases.day,1580,0,0,0,snd_KSW_Fish_Agemasen);
+	scr_KSW_AddFish("Special Week",spr_KSW_Fish_SpecialWeek,spr_KSW_Fish_SpecialWeek_Pal,series_Umamusume,glimmer,3,creamCrevasse,KSW_Phases.day,1580,0,0,,snd_KSW_Fish_Agemasen);
 	scr_KSW_AddFish("Still In Love",spr_KSW_Fish_StillInLove,spr_KSW_Fish_StillInLove_Pal,series_Umamusume,candy,3,hallowReen,KSW_Phases.night,1530);
 	scr_KSW_AddFish("Sweep Tosho",spr_KSW_Fish_SweepTosho,spr_KSW_Fish_SweepTosho_Pal,series_Umamusume,flux,2,hallowReen,KSW_Phases.afternoon,1390);
 	scr_KSW_AddFish("Symboli Rudolf",spr_KSW_Fish_SymboliRudolf,spr_KSW_Fish_SymboliRudolf_Pal,series_Umamusume,mint,3,grassBeach,KSW_Phases.afternoon,1590)
 	scr_KSW_AddFish("Tokai Teio",spr_KSW_Fish_TokaiTeio,spr_KSW_Fish_TokaiTeio_Pal,series_Umamusume,mage,3,grassBeach,KSW_Phases.day,1500);
 	scr_KSW_AddFish("Tsurumaru Tsuyoshi",spr_KSW_Fish_TsurumaruTsuyoshi,spr_KSW_Fish_TsurumaruTsuyoshi_Pal,series_Umamusume,glimmer,2,cloudyPark,KSW_Phases.afternoon,1600);
 	scr_KSW_AddFish("Vodka",spr_KSW_Fish_Vodka,spr_KSW_Fish_Vodka_Pal,series_Umamusume,legion,2,grassBeach,KSW_Phases.afternoon,1650);
+	scr_KSW_AddFish("Gold Ship (Goldshi 2)",spr_KSW_Fish_GoldshipGoldshisGrandAdventure2,spr_KSW_Fish_GoldshipGoldshisGrandAdventure2_Pal,series_Umamusume,candy,3,androidPort,KSW_Phases.none,12000);
+	scr_KSW_AddFish("Haru Urara",spr_KSW_Fish_HaruUrara,spr_KSW_Fish_HaruUrara_Pal,series_Umamusume,glimmer,1,grassBeach,KSW_Phases.day,1400,0,0,,snd_KSW_Fish_HaruUrara);
+	scr_KSW_AddFish("Nice Nature",spr_KSW_Fish_NiceNature,spr_KSW_Fish_NiceNature_Pal,series_Umamusume,mint,1,grassBeach,KSW_Phases.day,1570,0,0,,snd_KSW_Fish_NiceNature);
+	scr_KSW_AddFish("Rice Shower",spr_KSW_Fish_RiceShower,spr_KSW_Fish_RiceShower_Pal,series_Umamusume,flux,3,hallowReen,KSW_Phases.day,1450);
+	scr_KSW_AddFish("Ransom",spr_KSW_Fish_Ransom,spr_KSW_Fish_Ransom_Pal,series_doors,candy,3,androidPort,KSW_Phases.none,1,0,0,,snd_KSW_Fish_Ransom);
+	scr_KSW_AddFish("School Crest",spr_KSW_Fish_SchoolCrest,spr_KSW_Fish_SchoolCrest_Pal,series_Danganronpa,borange,1,hallowReen,KSW_Phases.night,100)
+	scr_KSW_AddFish("Despair Bat",spr_KSW_Fish_DespairBat,spr_KSW_Fish_DespairBat_Pal,series_Danganronpa,borange,2,grassBeach,KSW_Phases.afternoon,1000);
+	scr_KSW_AddFish("Crazy Diamond (DR)",spr_KSW_Fish_CrazyDiamondDR,spr_KSW_Fish_CrazyDiamondDR_Pal,series_Danganronpa,flux,2,serranoSprings,KSW_Phases.afternoon,2000);
+	scr_KSW_AddFish("Super Robo Justice",spr_KSW_Fish_SuperRoboJustice,spr_KSW_Fish_SuperRoboJustice_Pal,series_Danganronpa,legion,2,grassBeach,KSW_Phases.night,3000);
+	scr_KSW_AddFish("Alter Lump",spr_KSW_Fish_AlterLump,spr_KSW_Fish_AlterLump_Pal,series_Danganronpa,mint,2,androidPort,KSW_Phases.none,4000);
+	scr_KSW_AddFish("Dream Island Rocket",spr_KSW_Fish_DreamIslandRocket,spr_KSW_Fish_DreamIslandRocket_Pal,series_Danganronpa,legion,2,cloudyPark,KSW_Phases.night,5000);
+	scr_KSW_AddFish("Monokuma Hairties",spr_KSW_Fish_MonokumaHairties,spr_KSW_Fish_MonokumaHairties_Pal,series_Danganronpa,candy,3,hallowReen,KSW_Phases.night,6000);
+	scr_KSW_AddFish("Easter Egg",spr_KSW_Fish_EasterEgg,spr_KSW_Fish_EasterEgg_Pal,series_Danganronpa,candy,3,hallowReen,KSW_Phases.none,7000);
 	scr_KSW_AddFish("Gold Ship (GGA 2)",spr_KSW_Fish_GoldshipGoldshisGrandAdventure2,spr_KSW_Fish_GoldshipGoldshisGrandAdventure2_Pal,series_Umamusume,candy,3,androidPort,KSW_Phases.none,12000);
-	scr_KSW_AddFish("Source",spr_KSW_Fish_Source,spr_KSW_Fish_Source_Pal,series_OFF,mint,1,cloudyPark,KSW_Phases.day,2025,0,0,0,snd_KSW_Fish_Source);
-	scr_KSW_AddFish("Malidicion",spr_KSW_Fish_Maldicion,spr_KSW_Fish_Maldicion_Pal,series_OFF,mage,1,cloudyPark,KSW_Phases.night,2025,5,-4,0,snd_KSW_Fish_Maldicion);
-	scr_KSW_AddFish("Psalmanazar and Herodotus",spr_KSW_Fish_PsalmHerod,spr_KSW_Fish_PsalmHerod_Pal,series_OFF,mage,2,cloudyPark,KSW_Phases.day,12025,0,0,0,snd_KSW_Fish_PsalmHerod);
-	scr_KSW_AddFish("Justus",spr_KSW_Fish_Justus,spr_KSW_Fish_Justus_Pal,series_OFF,mint,2,cloudyPark,KSW_Phases.night,12025,0,11,0,snd_KSW_Fish_Justus);
-	scr_KSW_AddFish("Carnival",spr_KSW_Fish_Carnival,spr_KSW_Fish_Carnival_Pal,series_OFF,flux,3,cloudyPark,KSW_Phases.day,102025,0,11,0,snd_KSW_Fish_Carnival);
-	scr_KSW_AddFish("Cob",spr_KSW_Fish_Cob,spr_KSW_Fish_Cob_Pal,series_OFF,candy,3,cloudyPark,KSW_Phases.night,102025,0,0,0,snd_KSW_Fish_Cob);
-	scr_KSW_AddFish("Flying enoch",spr_KSW_Fish_FlyingEnoch,spr_KSW_Fish_FlyingEnoch_Pal,series_OFF,mage,2,cloudyPark,KSW_Phases.none,10000,0,0,0,snd_KSW_Fish_FlyingEnoch);
-	scr_KSW_AddFish("Baleine",spr_KSW_Fish_Baleine,spr_KSW_Fish_Baleine_Pal,series_OFF,mage,1,anyStage,KSW_Phases.none,100000,-22,-15,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("Blind Specter",spr_KSW_Fish_BlindSpecter,spr_KSW_Fish_BlindSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,1000,-11,3,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("Crown of the dead",spr_KSW_Fish_Crownofthedead,spr_KSW_Fish_Crownofthedead_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,1000,-6,-17,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("Infernal Specter",spr_KSW_Fish_InfernalSpecter,spr_KSW_Fish_InfernalSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,1000,0,-6,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("Porter Specter",spr_KSW_Fish_PorterSpecter,spr_KSW_Fish_PorterSpecter_Pal,series_OFF,mage,1,anyStage,KSW_Phases.none,10000,-10,-13,0,snd_KSW_Fish_OffFish);
-	scr_KSW_AddFish("UpsideDown Specter",spr_KSW_Fish_UpsideDownSpecter,spr_KSW_Fish_UpsideDownSpecter_Pal,series_OFF,mage,0,anyStage,KSW_Phases.none,1000,-16,-36,0,snd_KSW_Fish_OffFish);
+	scr_KSW_AddFish("Jaws",spr_KSW_Fish_Jaws,spr_KSW_Fish_Jaws_Pal,series_SonicTheHedgehog,glimmer,0,androidPort,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Amenbo",spr_KSW_Fish_Amenbo,spr_KSW_Fish_Amenbo_Pal,series_SonicTheHedgehog,borange,0,androidPort,KSW_Phases.night,300);
+	scr_KSW_AddFish("Taga-Taga",spr_KSW_Fish_TagaTaga,spr_KSW_Fish_TagaTaga_Pal,series_SonicTheHedgehog,glimmer,0,androidPort,KSW_Phases.night,300);
+	scr_KSW_AddFish("Yago",spr_KSW_Fish_Yago,spr_KSW_Fish_Yago_Pal,series_SonicTheHedgehog,glimmer,0,androidPort,KSW_Phases.night,300);
+	scr_KSW_AddFish("Hotaru",spr_KSW_Fish_Hotaru,spr_KSW_Fish_Hotaru_Pal,series_SonicTheHedgehog,mage,0,androidPort,KSW_Phases.night,300);
+	scr_KSW_AddFish("Spiny",spr_KSW_Fish_Spiny,spr_KSW_Fish_Spiny_Pal,series_SonicTheHedgehog,flux,0,androidPort,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Ribot",spr_KSW_Fish_Ribot,spr_KSW_Fish_Ribot_Pal,series_SonicTheHedgehog,glimmer,0,androidPort,KSW_Phases.day,300);
+	scr_KSW_AddFish("Snail Blaster",spr_KSW_Fish_SnailBlaster,spr_KSW_Fish_SnailBlaster_Pal,series_SonicTheHedgehog,glimmer,0,androidPort,KSW_Phases.day,300);
+	scr_KSW_AddFish("Clamer",spr_KSW_Fish_Clamer,spr_KSW_Fish_Clamer_Pal,series_SonicTheHedgehog,candy,0,androidPort,KSW_Phases.night,300);
+	scr_KSW_AddFish("Piranha (Sonic)",spr_KSW_Fish_PiranhaSonic,spr_KSW_Fish_PiranhaSonic_Pal,series_SonicTheHedgehog,legion,0,androidPort,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Floatsam",spr_KSW_Fish_Floatsam,spr_KSW_Fish_Floatsam_Pal,series_SonicTheHedgehog,legion,0,androidPort,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Crawl",spr_KSW_Fish_Crawl,spr_KSW_Fish_Crawl_Pal,series_SonicTheHedgehog,glimmer,1,androidPort,KSW_Phases.night,3000);
+	scr_KSW_AddFish("Jugglesaw",spr_KSW_Fish_Jugglesaw,spr_KSW_Fish_Jugglesaw_Pal,series_SonicTheHedgehog,mint,1,androidPort,KSW_Phases.day,3000);
+	scr_KSW_AddFish("Egg Bubble",spr_KSW_Fish_EggBubble,spr_KSW_Fish_EggBubble_Pal,series_SonicTheHedgehog,legion,2,androidPort,KSW_Phases.afternoon,15000);
+	scr_KSW_AddFish("EGG-HVC-001",spr_KSW_Fish_EggHVC,spr_KSW_Fish_EggHVC_Pal,series_SonicTheHedgehog,mint,2,androidPort,KSW_Phases.day,15000);
+	scr_KSW_AddFish("Eggmarine",spr_KSW_Fish_Eggmarine,spr_KSW_Fish_Eggmarine_Pal,series_SonicTheHedgehog,borange,2,androidPort,KSW_Phases.afternoon,20000);
+	scr_KSW_AddFish("Egg Poison",spr_KSW_Fish_EggPoison,spr_KSW_Fish_EggPoison_Pal,series_SonicTheHedgehog,flux,2,androidPort,KSW_Phases.afternoon,20000);
+	scr_KSW_AddFish("Egg Drillster",spr_KSW_Fish_EggDrillster,spr_KSW_Fish_EggDrillster_Pal,series_SonicTheHedgehog,mint,2,androidPort,KSW_Phases.day,20000);
+	scr_KSW_AddFish("Egg Claw",spr_KSW_Fish_EggClaw,spr_KSW_Fish_EggClaw_Pal,series_SonicTheHedgehog,glimmer,2,androidPort,KSW_Phases.night,20000);
+	scr_KSW_AddFish("Egg Gravitron",spr_KSW_Fish_EggGravitron,spr_KSW_Fish_EggGravitron_Pal,series_SonicTheHedgehog,candy,2,androidPort,KSW_Phases.night,30000);
+	scr_KSW_AddFish("Egg Vortex",spr_KSW_Fish_EggVortex,spr_KSW_Fish_EggVortex_Pal,series_SonicTheHedgehog,flux,2,androidPort,KSW_Phases.day,30000);
+	scr_KSW_AddFish("Hotaru Hi-Watt",spr_KSW_Fish_HotaruHiWatt,spr_KSW_Fish_HotaruHiWatt_Pal,series_SonicTheHedgehog,mint,2,androidPort,KSW_Phases.night,40000);
+	scr_KSW_AddFish("Laundro-Mobile",spr_KSW_Fish_LaundroMobile,spr_KSW_Fish_LaundroMobile_Pal,series_SonicTheHedgehog,glimmer,2,androidPort,KSW_Phases.day,40000);
+	scr_KSW_AddFish("Silver Sonic",spr_KSW_Fish_SilverSonic,spr_KSW_Fish_SilverSonic_Pal,series_SonicTheHedgehog,legion,2,androidPort,KSW_Phases.none,14000);
+	scr_KSW_AddFish("Mecha Sonic Mk. I",spr_KSW_Fish_MechaSonic1,spr_KSW_Fish_MechaSonic1_Pal,series_SonicTheHedgehog,flux,2,androidPort,KSW_Phases.none,20000);
+	scr_KSW_AddFish("Mecha Sonic Mk. II",spr_KSW_Fish_MechaSonic2,spr_KSW_Fish_MechaSonic2_Pal,series_SonicTheHedgehog,mint,2,androidPort,KSW_Phases.none,20000);
+	scr_KSW_AddFish("Death Egg Robot",spr_KSW_Fish_DeathEggRobot,spr_KSW_Fish_DeathEggRobot_Pal,series_SonicTheHedgehog,flux,3,androidPort,KSW_Phases.none,200000);
+	scr_KSW_AddFish("Buzz Bomber",spr_KSW_Fish_BuzzBomber,spr_KSW_Fish_BuzzBomber_Pal,series_SonicTheHedgehog,mint,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Batbrain",spr_KSW_Fish_Batbrain,spr_KSW_Fish_Batbrain_Pal,series_SonicTheHedgehog,flux,0,cloudyPark,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Needlenose",spr_KSW_Fish_Needlenose,spr_KSW_Fish_Needlenose_Pal,series_SonicTheHedgehog,borange,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Ga",spr_KSW_Fish_Ga,spr_KSW_Fish_Ga_Pal,series_SonicTheHedgehog,borange,0,cloudyPark,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Pata-Bata",spr_KSW_Fish_PataBata,spr_KSW_Fish_PataBata_Pal,series_SonicTheHedgehog,borange,0,cloudyPark,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Kanabun",spr_KSW_Fish_Kanabun,spr_KSW_Fish_Kanabun_Pal,series_SonicTheHedgehog,flux,0,cloudyPark,KSW_Phases.night,300);
+	scr_KSW_AddFish("Tonbo",spr_KSW_Fish_Tonbo,spr_KSW_Fish_Tonbo_Pal,series_SonicTheHedgehog,glimmer,0,cloudyPark,KSW_Phases.afternoon,300);
+	scr_KSW_AddFish("Buzzer",spr_KSW_Fish_Buzzer,spr_KSW_Fish_Buzzer_Pal,series_SonicTheHedgehog,mint,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Balkiry",spr_KSW_Fish_Balkiry,spr_KSW_Fish_Balkiry_Pal,series_SonicTheHedgehog,mage,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Nebula",spr_KSW_Fish_Nebula,spr_KSW_Fish_Nebula_Pal,series_SonicTheHedgehog,mage,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Batbot",spr_KSW_Fish_Batbot,spr_KSW_Fish_Batbot_Pal,series_SonicTheHedgehog,glimmer,0,cloudyPark,KSW_Phases.night,300);
+	scr_KSW_AddFish("Butterdroid",spr_KSW_Fish_Butterdroid,spr_KSW_Fish_Butterdroid_Pal,series_SonicTheHedgehog,mint,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Flybot767",spr_KSW_Fish_Flybot767,spr_KSW_Fish_Flybot767_Pal,series_SonicTheHedgehog,glimmer,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Shutterbug",spr_KSW_Fish_Shutterbug,spr_KSW_Fish_Shutterbug_Pal,series_SonicTheHedgehog,mage,0,cloudyPark,KSW_Phases.night,300);
+	scr_KSW_AddFish("Vultron",spr_KSW_Fish_Vultron,spr_KSW_Fish_Vultron_Pal,series_SonicTheHedgehog,borange,0,cloudyPark,KSW_Phases.day,300);
+	scr_KSW_AddFish("Poh-Bee",spr_KSW_Fish_PohBee,spr_KSW_Fish_PohBee_Pal,series_SonicTheHedgehog,flux,1,cloudyPark,KSW_Phases.night,3000);
+	scr_KSW_AddFish("Bombbearer",spr_KSW_Fish_Bombbearer,spr_KSW_Fish_Bombbearer_Pal,series_SonicTheHedgehog,flux,1,cloudyPark,KSW_Phases.day,3000);
+	scr_KSW_AddFish("Turbo Turtle",spr_KSW_Fish_TurboTurtle,spr_KSW_Fish_TurboTurtle_Pal,series_SonicTheHedgehog,candy,1,cloudyPark,KSW_Phases.none,3000);
+	scr_KSW_AddFish("UFO (Sonic CD)",spr_KSW_Fish_UFOCD,spr_KSW_Fish_UFOCD_Pal,series_SonicTheHedgehog,legion,2,cloudyPark,KSW_Phases.none,15000);
+	scr_KSW_AddFish("Egg Mobile",spr_KSW_Fish_EggMobile,spr_KSW_Fish_EggMobile_Pal,series_SonicTheHedgehog,mint,2,cloudyPark,KSW_Phases.none,10000);
+	scr_KSW_AddFish("Weather Globe",spr_KSW_Fish_WeatherGlobe,spr_KSW_Fish_WeatherGlobe_Pal,series_SonicTheHedgehog,candy,2,cloudyPark,KSW_Phases.afternoon,40000);
+	scr_KSW_AddFish("Tornado",spr_KSW_Fish_Tornado,spr_KSW_Fish_Tornado_Pal,series_SonicTheHedgehog,mage,3,cloudyPark,KSW_Phases.day,20000);
+	scr_KSW_AddFish("Big Arms",spr_KSW_Fish_BigArms,spr_KSW_Fish_BigArms_Pal,series_SonicTheHedgehog,legion,3,cloudyPark,KSW_Phases.afternoon,30000);
+	scr_KSW_AddFish("Final Weapon",spr_KSW_Fish_FinalWeapon,spr_KSW_Fish_FinalWeapon_Pal,series_SonicTheHedgehog,flux,3,cloudyPark,KSW_Phases.night,350000);
+	scr_KSW_AddFish("The Alchemeister",spr_KSW_Fish_TheAlchemeister,spr_KSW_Fish_TheAlchemeister_Pal,series_ShovelKnight,flux,2,creamCrevasse,KSW_Phases.night,8000);
+	scr_KSW_AddFish("Specter Knight",spr_KSW_Fish_SpecterKnight,spr_KSW_Fish_SpecterKnight_Pal,series_ShovelKnight,candy,3,hallowReen,KSW_Phases.night,22000);
+	scr_KSW_AddFish("Nightmare Reize",spr_KSW_Fish_NightmareReize,spr_KSW_Fish_NightmareReize_Pal,series_ShovelKnight,flux,3,hallowReen,KSW_Phases.night,99000);
+	scr_KSW_AddFish("King Knight",spr_KSW_Fish_KingKnight,spr_KSW_Fish_KingKnight_Pal,series_ShovelKnight,glimmer,3,serranoSprings,KSW_Phases.day,40000);
+	scr_KSW_AddFish("Croaker",spr_KSW_Fish_Croaker,spr_KSW_Fish_Croaker_Pal,series_ShovelKnight,borange,1,serranoSprings,KSW_Phases.day,2000);
+	scr_KSW_AddFish("Skip",spr_KSW_Fish_Skip,spr_KSW_Fish_Skip_Pal,series_ShovelKnight,borange,1,serranoSprings,KSW_Phases.afternoon,2000);
+	scr_KSW_AddFish("Toader",spr_KSW_Fish_Toader,spr_KSW_Fish_Toader_Pal,series_ShovelKnight,borange,1,serranoSprings,KSW_Phases.night,2000);
+	scr_KSW_AddFish("Mole Minion",spr_KSW_Fish_MoleMinion,spr_KSW_Fish_MoleMinion_Pal,series_ShovelKnight,borange,2,serranoSprings,KSW_Phases.afternoon,7000);
+	scr_KSW_AddFish("Mole Knight",spr_KSW_Fish_MoleKnight,spr_KSW_Fish_MoleKnight_Pal,series_ShovelKnight,borange,3,serranoSprings,KSW_Phases.afternoon,20000);
+	scr_KSW_AddFish("Plague Minion",spr_KSW_Fish_PlagueMinion,spr_KSW_Fish_PlagueMinion_Pal,series_ShovelKnight,flux,1,androidPort,KSW_Phases.night,1500);
+	scr_KSW_AddFish("Plague Knight",spr_KSW_Fish_PlagueKnight,spr_KSW_Fish_PlagueKnight_Pal,series_ShovelKnight,flux,3,androidPort,KSW_Phases.night,18000);
+	scr_KSW_AddFish("Tinker Knight",spr_KSW_Fish_TinkerKnight,spr_KSW_Fish_TinkerKnight_Pal,series_ShovelKnight,legion,3,androidPort,KSW_Phases.night,9000);
+	scr_KSW_AddFish("Tinker Tank",spr_KSW_Fish_TinkerTank,spr_KSW_Fish_TinkerTank_Pal,series_ShovelKnight,legion,3,androidPort,KSW_Phases.night,90000);
+	scr_KSW_AddFish("Cooper",spr_KSW_Fish_Cooper,spr_KSW_Fish_Cooper_Pal,series_ShovelKnight,glimmer,1,cloudyPark,KSW_Phases.day,2000);
+	scr_KSW_AddFish("Ledge Farmer",spr_KSW_Fish_LedgeFarmer,spr_KSW_Fish_LedgeFarmer_Pal,series_ShovelKnight,legion,1,cloudyPark,KSW_Phases.day,2000);
+	scr_KSW_AddFish("Peacock",spr_KSW_Fish_Peacock,spr_KSW_Fish_Peacock_Pal,series_ShovelKnight,mint,1,cloudyPark,KSW_Phases.afternoon,2000);
+	scr_KSW_AddFish("Creech",spr_KSW_Fish_Creech,spr_KSW_Fish_Creech_Pal,series_ShovelKnight,flux,1,cloudyPark,KSW_Phases.night,2000);
+	scr_KSW_AddFish("Madam Meeber",spr_KSW_Fish_MadamMeeber,spr_KSW_Fish_MadamMeeber_Pal,series_ShovelKnight,candy,1,cloudyPark,KSW_Phases.day,9000);
+	scr_KSW_AddFish("Tadfloat",spr_KSW_Fish_Tadfloat,spr_KSW_Fish_Tadfloat_Pal,series_ShovelKnight,mint,0,cloudyPark,KSW_Phases.night,500);
+	scr_KSW_AddFish("Macawbe",spr_KSW_Fish_Macawbe,spr_KSW_Fish_Macawbe_Pal,series_ShovelKnight,flux,0,cloudyPark,KSW_Phases.night,500);
+	scr_KSW_AddFish("Planto",spr_KSW_Fish_Planto,spr_KSW_Fish_Planto_Pal,series_ShovelKnight,mint,0,cloudyPark,KSW_Phases.day,500);
+	scr_KSW_AddFish("Baby Griffoth",spr_KSW_Fish_BabyGriffoth,spr_KSW_Fish_BabyGriffoth_Pal,series_ShovelKnight,glimmer,0,cloudyPark,KSW_Phases.day,500);
+	scr_KSW_AddFish("Griffoth",spr_KSW_Fish_Griffoth,spr_KSW_Fish_Griffoth_Pal,series_ShovelKnight,glimmer,1,cloudyPark,KSW_Phases.day,5000);
+	scr_KSW_AddFish("Goldome",spr_KSW_Fish_Goldome,spr_KSW_Fish_Goldome_Pal,series_ShovelKnight,glimmer,1,cloudyPark,KSW_Phases.afternoon,2000);
+	scr_KSW_AddFish("Hoverhaft",spr_KSW_Fish_Hoverhaft,spr_KSW_Fish_Hoverhaft_Pal,series_ShovelKnight,glimmer,1,cloudyPark,KSW_Phases.afternoon,2000);
+	scr_KSW_AddFish("Hover Meanie",spr_KSW_Fish_HoverMeanie,spr_KSW_Fish_HoverMeanie_Pal,series_ShovelKnight,glimmer,1,cloudyPark,KSW_Phases.afternoon,2000);
+	scr_KSW_AddFish("Blubber Meanie",spr_KSW_Fish_BlubberMeanie,spr_KSW_Fish_BlubberMeanie_Pal,series_ShovelKnight,glimmer,1,cloudyPark,KSW_Phases.afternoon,5000);
+	scr_KSW_AddFish("The Dinghy Dropper",spr_KSW_Fish_TheDinghyDropper,spr_KSW_Fish_TheDinghyDropper_Pal,series_ShovelKnight,flux,2,cloudyPark,KSW_Phases.afternoon,7000);
+	scr_KSW_AddFish("Propeller Knight",spr_KSW_Fish_PropellerKnight,spr_KSW_Fish_PropellerKnight_Pal,series_ShovelKnight,glimmer,3,cloudyPark,KSW_Phases.afternoon,20000);
+	scr_KSW_AddFish("King Birder",spr_KSW_Fish_KingBirder,spr_KSW_Fish_KingBirder_Pal,series_ShovelKnight,mage,3,cloudyPark,KSW_Phases.day,80000);
+	scr_KSW_AddFish("Giga Cardia",spr_KSW_Fish_GigaCardia,spr_KSW_Fish_GigaCardia_Pal,series_ShovelKnight,flux,3,cloudyPark,KSW_Phases.night,99999);
+	scr_KSW_AddFish("Gordon Freeman",spr_KSW_Fish_GordonFreeman,spr_KSW_Fish_GordonFreeman_Pal,series_HalfLife,borange,3,androidPort,KSW_Phases.none,19980);
+	scr_KSW_AddFish("The G-Man",spr_KSW_Fish_GMan,spr_KSW_Fish_GMan_Pal,series_HalfLife,flux,3,androidPort,KSW_Phases.none,199900);
+	scr_KSW_AddFish("Alyx Vance",spr_KSW_Fish_AlyxVance,spr_KSW_Fish_AlyxVance_Pal,series_HalfLife,legion,3,androidPort,KSW_Phases.none,20040);
+	scr_KSW_AddFish("Eli Vance",spr_KSW_Fish_EliVance,spr_KSW_Fish_EliVance_Pal,series_HalfLife,mint,2,androidPort,KSW_Phases.none,19980);
+	scr_KSW_AddFish("Barney Calhoun",spr_KSW_Fish_BarneyCalhoun,spr_KSW_Fish_BarneyCalhoun_Pal,series_HalfLife,mage,2,androidPort,KSW_Phases.none,19980);
+	scr_KSW_AddFish("Dr. Kleiner",spr_KSW_Fish_DrKleiner,spr_KSW_Fish_DrKleiner_Pal,series_HalfLife,glimmer,2,androidPort,KSW_Phases.none,19980);
+	scr_KSW_AddFish("Strider",spr_KSW_Fish_Strider,spr_KSW_Fish_Strider_Pal,series_HalfLife,legion,2,androidPort,KSW_Phases.none,20070,0,40);
+	scr_KSW_AddFish("Combine Soldier",spr_KSW_Fish_CombineSoldier,spr_KSW_Fish_CombineSoldier_Pal,series_HalfLife,legion,1,androidPort,KSW_Phases.none,2004);
+	scr_KSW_AddFish("Headcrab Zombie",spr_KSW_Fish_HeadcrabZombie,spr_KSW_Fish_HeadcrabZombie_Pal,series_HalfLife,borange,0,androidPort,KSW_Phases.none,198);
+	scr_KSW_AddFish("Manhack",spr_KSW_Fish_Manhack,spr_KSW_Fish_Manhack_Pal,series_HalfLife,legion,1,cloudyPark,KSW_Phases.day,2004);
+	scr_KSW_AddFish("Gunship",spr_KSW_Fish_Gunship,spr_KSW_Fish_Gunship_Pal,series_HalfLife,legion,2,cloudyPark,KSW_Phases.day,20040,-40,0);
+	scr_KSW_AddFish("Snow Pippi",spr_KSW_Fish_SnowPippi,spr_KSW_Fish_SnowPippi_Pal,series_Mother,legion,1,creamCrevasse,KSW_Phases.day,1000);
+	scr_KSW_AddFish("Canary Chick",spr_KSW_Fish_CanaryChick,spr_KSW_Fish_CanaryChick_Pal,series_MotherEncore,borange,0,cloudyPark,KSW_Phases.day,100);
+	scr_KSW_AddFish("Alligator (Mother)",spr_KSW_Fish_AlligatorMother,spr_KSW_Fish_AlligatorMother_Pal,series_MotherEncore,mint,0,hallowReen,KSW_Phases.day,100);
+	scr_KSW_AddFish("Woodoh",spr_KSW_Fish_Woodoh,spr_KSW_Fish_Woodoh_Pal,series_MotherEncore,glimmer,0,hallowReen,KSW_Phases.day,100);
+	scr_KSW_AddFish("Rat King (Mother)",spr_KSW_Fish_RatKingMother,spr_KSW_Fish_RatKingMother_Pal,series_MotherEncore,legion,2,hallowReen,KSW_Phases.none,10000);
+	scr_KSW_AddFish("Fire Ball",spr_KSW_Fish_FireBall,spr_KSW_Fish_FireBall_Pal,series_MotherEncore,borange,0,serranoSprings,KSW_Phases.none,100);
+	scr_KSW_AddFish("Bomber",spr_KSW_Fish_Bomber,spr_KSW_Fish_Bomber_Pal,series_MotherEncore,legion,0,androidPort,KSW_Phases.none,100);
+	scr_KSW_AddFish("Scrapper",spr_KSW_Fish_Scrapper,spr_KSW_Fish_Scrapper_Pal,series_MotherEncore,legion,1,androidPort,KSW_Phases.none,1000);
+	scr_KSW_AddFish("Dr. Distorto",spr_KSW_Fish_DrDistorto,spr_KSW_Fish_DrDistorto_Pal,series_MotherEncore,legion,2,androidPort,KSW_Phases.none,10000);
+	scr_KSW_AddFish("Magic Snail",spr_KSW_Fish_MagicSnail,spr_KSW_Fish_MagicSnail_Pal,series_MotherEncore,candy,0,cloudyPark,KSW_Phases.day,100);
+	scr_KSW_AddFish("Eagle",spr_KSW_Fish_Eagle,spr_KSW_Fish_Eagle_Pal,series_MotherEncore,mint,1,cloudyPark,KSW_Phases.afternoon,1000);
+	scr_KSW_AddFish("The Fish",spr_KSW_Fish_TheFish,spr_KSW_Fish_TheFish_Pal,series_MotherEncore,flux,2,cloudyPark,KSW_Phases.night,10000);
 	#endregion
-	#endregion
-}
+	}#endregion
